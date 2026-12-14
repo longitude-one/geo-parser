@@ -14,11 +14,11 @@ declare(strict_types=1);
 
 namespace LongitudeOne\GeoParser\Tests;
 
-use LongitudeOne\SpatialCore\Diagnostic\DiagnosticValueFormatter;
 use LongitudeOne\GeoParser\Exception\ExceptionInterface;
 use LongitudeOne\GeoParser\Exception\RangeException;
 use LongitudeOne\GeoParser\Internal\Cardinal;
 use LongitudeOne\GeoParser\Parser;
+use LongitudeOne\SpatialCore\Diagnostic\DiagnosticValueFormatter;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 

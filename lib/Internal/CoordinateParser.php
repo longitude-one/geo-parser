@@ -14,14 +14,14 @@ declare(strict_types=1);
 
 namespace LongitudeOne\GeoParser\Internal;
 
-use LongitudeOne\SpatialCore\Diagnostic\DiagnosticValueFormatter;
-use LongitudeOne\SpatialCore\Enum\AxisEnum;
 use LongitudeOne\GeoParser\Coordinate;
 use LongitudeOne\GeoParser\Exception\LogicException;
 use LongitudeOne\GeoParser\Exception\RangeException;
 use LongitudeOne\GeoParser\Exception\UnexpectedValueException;
 use LongitudeOne\GeoParser\Lexer;
 use LongitudeOne\GeoParser\Point;
+use LongitudeOne\SpatialCore\Diagnostic\DiagnosticValueFormatter;
+use LongitudeOne\SpatialCore\Enum\AxisEnum;
 
 /**
  * Parse one or two coordinate values from text input.

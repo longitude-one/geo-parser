@@ -14,10 +14,10 @@ declare(strict_types=1);
 
 namespace LongitudeOne\GeoParser\Tests;
 
-use LongitudeOne\SpatialCore\Enum\AxisEnum;
 use LongitudeOne\GeoParser\Exception\LogicException;
 use LongitudeOne\GeoParser\Internal\TokenStream;
 use LongitudeOne\GeoParser\Lexer;
+use LongitudeOne\SpatialCore\Enum\AxisEnum;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 

@@ -14,9 +14,9 @@ declare(strict_types=1);
 
 namespace LongitudeOne\GeoParser\Internal;
 
+use LongitudeOne\GeoParser\Exception\LogicException;
 use LongitudeOne\SpatialCore\Diagnostic\DiagnosticValueFormatter;
 use LongitudeOne\SpatialCore\Enum\AxisEnum;
-use LongitudeOne\GeoParser\Exception\LogicException;
 
 /**
  * Cardinal direction with its axis and numeric sign.
