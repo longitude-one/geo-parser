@@ -59,8 +59,12 @@ invalid syntax and geographic range failures when applicable. Run
 
 Use Conventional Commits: `type(scope): description` , for example
 `fix(parser): reject invalid cardinal pair` . Common types are `feat` , `fix` ,
-`refactor` , `docs` , `quality` , `test` , `ci` , and `chore` . Keep commits
-focused.
+`refactor` , `docs` , `security` , `quality` , `test` , `ci` , and `chore` . Keep
+commits focused.
+
+For a breaking change, add `!` before the colon, for example
+`feat(parser)!: change coordinate parsing`, and describe the migration in a
+`BREAKING CHANGE:` footer when additional detail is needed.
 
 Pull requests should explain what changed and why, link the relevant issue when
 available, and include tests that demonstrate fixes or new behavior. Update
