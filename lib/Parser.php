@@ -58,7 +58,7 @@ final class Parser
             return $this->input;
         }
 
-        return (new CoordinateParser($this->input))->parse();
+        return new CoordinateParser($this->input)->parse();
     }
 
     /**
@@ -80,6 +80,6 @@ final class Parser
             return new Coordinate($this->input);
         }
 
-        return (new CoordinateParser($this->input))->parseAsCoordinates();
+        return new CoordinateParser($this->input)->parseAsCoordinates();
     }
 }

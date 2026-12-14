@@ -93,7 +93,7 @@ class SecurityTest extends TestCase
     {
         $this->expectException(UnexpectedValueException::class);
 
-        (new Parser($input))->parse();
+        new Parser($input)->parse();
     }
 
     /**
@@ -109,7 +109,7 @@ class SecurityTest extends TestCase
         $input = "40\r\nFAKE LOG LINE: admin logged in\r\nN";
 
         try {
-            (new Parser($input))->parse();
+            new Parser($input)->parse();
             self::fail('Expected an UnexpectedValueException to be thrown.');
         } catch (UnexpectedValueException $exception) {
             self::assertStringNotContainsString("\r", $exception->getMessage(), 'Exception message must not contain a carriage return coming from the raw input, as this would allow log/CRLF injection.');
@@ -127,7 +127,7 @@ class SecurityTest extends TestCase
         $input = str_repeat('x', 100000);
 
         try {
-            (new Parser($input))->parse();
+            new Parser($input)->parse();
             self::fail('Expected an UnexpectedValueException to be thrown.');
         } catch (UnexpectedValueException $exception) {
             $truncated = str_repeat('x', DiagnosticValueFormatter::MAX_LENGTH - 1).'…';
@@ -154,7 +154,7 @@ class SecurityTest extends TestCase
     #[DataProvider('dataSourceExtremeValues')]
     public function testExtremeValueWithoutCardinalIsNotRangeChecked(string $input, float $expected): void
     {
-        $value = (new Parser($input))->parse();
+        $value = new Parser($input)->parse();
 
         self::assertSame($expected, $value);
     }
@@ -188,7 +188,7 @@ class SecurityTest extends TestCase
     {
         $this->expectException(UnexpectedValueException::class);
 
-        (new Parser("40\0N"))->parse();
+        new Parser("40\0N")->parse();
     }
 
     /**
@@ -200,7 +200,7 @@ class SecurityTest extends TestCase
         $this->expectException(InvalidArgumentException::class);
         $this->expectExceptionMessageIsOrContains('An input value must be provided to either the constructor or the parseAsCoordinates method.');
 
-        (new Parser())->parseAsCoordinates();
+        new Parser()->parseAsCoordinates();
     }
 
     /**
@@ -212,7 +212,7 @@ class SecurityTest extends TestCase
         $this->expectException(InvalidArgumentException::class);
         $this->expectExceptionMessageIsOrContains('An input value must be provided to either the constructor or the parse method.');
 
-        (new Parser())->parse();
+        new Parser()->parse();
     }
 
     /**
@@ -240,7 +240,7 @@ class SecurityTest extends TestCase
     {
         $this->expectException(UnexpectedValueException::class);
 
-        (new Parser('--40'))->parse();
+        new Parser('--40')->parse();
     }
 
     /**
@@ -294,7 +294,7 @@ class SecurityTest extends TestCase
     {
         try {
             $method = $asCoordinates ? 'parseAsCoordinates' : 'parse';
-            (new Parser($input))->{$method}();
+            new Parser($input)->{$method}();
 
             self::fail('Expected an UnexpectedValueException to be thrown.');
         } catch (UnexpectedValueException) {

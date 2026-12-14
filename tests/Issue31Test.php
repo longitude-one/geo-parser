@@ -97,7 +97,7 @@ final class Issue31Test extends TestCase
     {
         self::expectException($exception);
 
-        (new Parser($input))->parse();
+        new Parser($input)->parse();
     }
 
     /**
@@ -111,6 +111,6 @@ final class Issue31Test extends TestCase
     {
         self::expectException($exception);
 
-        (new Parser($input))->parseAsCoordinates();
+        new Parser($input)->parseAsCoordinates();
     }
 }

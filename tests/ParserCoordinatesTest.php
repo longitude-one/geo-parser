@@ -48,7 +48,7 @@ class ParserCoordinatesTest extends TestCase
      */
     public function testKeepsAxesForCanonicalLongitudeLatitudePoint(): void
     {
-        $result = (new Parser('79°56′55″W, 40°26′46″N'))->parseAsCoordinates();
+        $result = new Parser('79°56′55″W, 40°26′46″N')->parseAsCoordinates();
 
         self::assertInstanceOf(Point::class, $result);
         self::assertSame(AxisEnum::LONGITUDE, $result->getFirst()->getAxis());
@@ -62,7 +62,7 @@ class ParserCoordinatesTest extends TestCase
      */
     public function testLeavesAxesNullForPointWithoutCardinals(): void
     {
-        $result = (new Parser('40.222°, -79.5852°'))->parseAsCoordinates();
+        $result = new Parser('40.222°, -79.5852°')->parseAsCoordinates();
 
         self::assertInstanceOf(Point::class, $result);
         self::assertNull($result->getFirst()->getAxis());
@@ -80,7 +80,7 @@ class ParserCoordinatesTest extends TestCase
     #[DataProvider('dataSourceStructuredCoordinates')]
     public function testParseAsCoordinatesReturnsExpectedStructure(string|int $input, Coordinate|Point $expectedCoordinates): void
     {
-        self::assertEquals($expectedCoordinates, (new Parser())->parseAsCoordinates($input));
+        self::assertEquals($expectedCoordinates, new Parser()->parseAsCoordinates($input));
     }
 
     /**

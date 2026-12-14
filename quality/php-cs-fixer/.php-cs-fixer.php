@@ -48,9 +48,8 @@ return $config->setRules([
     '@autoPHPMigration:risky' => true,
     '@autoPHPUnitMigration:risky' => true,
     'declare_strict_types' => true,
-    // Keep parentheses for PHP 8.3 compatibility.
     'new_expression_parentheses' => [
-        'use_parentheses' => true,
+        'use_parentheses' => false,
     ],
     'ordered_interfaces' => [
         'direction' => 'ascend',

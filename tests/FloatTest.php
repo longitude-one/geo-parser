@@ -58,7 +58,7 @@ class FloatTest extends TestCase
     #[DataProvider('dataSourceFractionalMinutes')]
     public function testFractionalMinutesAreNormalized(string $input, float|array $expected): void
     {
-        self::assertSame($expected, (new Parser($input))->parse());
+        self::assertSame($expected, new Parser($input)->parse());
     }
 
     /**
@@ -70,6 +70,6 @@ class FloatTest extends TestCase
     #[DataProvider('dataSourceFractionalSeconds')]
     public function testFractionalSecondsAreNormalized(string $input, float|array $expected): void
     {
-        self::assertSame($expected, (new Parser($input))->parse());
+        self::assertSame($expected, new Parser($input)->parse());
     }
 }

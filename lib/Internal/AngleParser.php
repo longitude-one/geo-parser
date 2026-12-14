@@ -110,19 +110,19 @@ final class AngleParser
                 $this->nextSymbol = Lexer::T_DEGREE;
             }
 
-            return (new Angle($degrees))->toDecimalDegrees();
+            return new Angle($degrees)->toDecimalDegrees();
         }
 
         $degrees = (int) $this->number();
 
         if (null === $this->symbol() || $this->isSpaceSeparatedCoordinateStarting()) {
-            return (new Angle($degrees))->toDecimalDegrees();
+            return new Angle($degrees)->toDecimalDegrees();
         }
 
         $minutes = $this->minutes();
         $seconds = $this->canReadSeconds ? $this->seconds() : null;
 
-        return (new Angle($degrees, $minutes, $seconds))->toDecimalDegrees();
+        return new Angle($degrees, $minutes, $seconds)->toDecimalDegrees();
     }
 
     /**

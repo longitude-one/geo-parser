@@ -66,7 +66,7 @@ final class DiagnosticExceptionsTest extends TestCase
             $input = $prefix.$value;
             foreach (['parse', 'parseAsCoordinates'] as $method) {
                 try {
-                    (new Parser($input))->{$method}();
+                    new Parser($input)->{$method}();
                     self::fail('Expected a library exception.');
                 } catch (ExceptionInterface $exception) {
                     self::assertStringContainsString(DiagnosticValueFormatter::format($input), $exception->getMessage());

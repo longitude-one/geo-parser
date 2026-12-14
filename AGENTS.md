@@ -5,7 +5,7 @@
 This library parses geographic coordinate strings and requires PHP 8.4 or later;
 CI tests PHP 8.4, 8.5, and 8.6. Code uses PSR-4: `LongitudeOne\GeoParser\` maps
 to `lib/` . Public classes include `Lexer` , `Parser` , `Coordinate` , and
-`Point` . The axis enum is `LongitudeOne\Core\Enum\AxisEnum` , provided by
+`Point` . The axis enum is `LongitudeOne\SpatialCore\Enum\AxisEnum` , provided by
 `longitude-one/spatial-core` . Keep parser implementation details in
 `lib/Internal/` and library exceptions in `lib/Exception/` .
 
