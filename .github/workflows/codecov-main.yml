@@ -33,7 +33,7 @@ jobs:
       - name: Set up PHP
         uses: shivammathur/setup-php@v2
         with:
-          php-version: '8.3'
+          php-version: '8.4'
           coverage: pcov
           tools: composer:v2
           extensions: mbstring
@@ -42,10 +42,10 @@ jobs:
         with:
           path: ${{ runner.temp }}/composer-cache
           key: >-
-            ${{ runner.os }}-composer-8.3-${{ hashFiles('composer.json', 'quality/php-cs-fixer/composer.json',
+            ${{ runner.os }}-composer-8.4-${{ hashFiles('composer.json', 'quality/php-cs-fixer/composer.json',
             'quality/php-stan/composer.json', 'quality/php-mess-detector/composer.json',
             'quality/php-code-sniffer/composer.json') }}
-          restore-keys: ${{ runner.os }}-composer-8.3-
+          restore-keys: ${{ runner.os }}-composer-8.4-
       - name: Resolve library dependencies
         run: composer update --prefer-dist --no-interaction
       - name: Generate Clover coverage only

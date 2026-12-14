@@ -113,7 +113,7 @@ class ParserCharacterizationTest extends TestCase
     public function testInvalidInputMatchesCurrentExceptionContract(string $input, string $exception, string $message): void
     {
         self::expectException($exception);
-        self::expectExceptionMessage($message);
+        self::expectExceptionMessageIsOrContains($message);
 
         (new Parser($input))->parse();
     }

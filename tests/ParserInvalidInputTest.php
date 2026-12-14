@@ -60,7 +60,7 @@ class ParserInvalidInputTest extends TestCase
     public function testParseAsCoordinatesRejectsInvalidInput(string $input, string $exception, string $message): void
     {
         self::expectException($exception);
-        self::expectExceptionMessage($message);
+        self::expectExceptionMessageIsOrContains($message);
 
         (new Parser($input))->parseAsCoordinates();
     }
@@ -79,7 +79,7 @@ class ParserInvalidInputTest extends TestCase
     public function testParseRejectsInvalidInput(string $input, string $exception, string $message): void
     {
         self::expectException($exception);
-        self::expectExceptionMessage($message);
+        self::expectExceptionMessageIsOrContains($message);
 
         (new Parser($input))->parse();
     }
@@ -91,7 +91,7 @@ class ParserInvalidInputTest extends TestCase
     public function testRejectsLatitudeOutsideGeographicRange(): void
     {
         self::expectException(RangeException::class);
-        self::expectExceptionMessage('Latitude must be between -90 and 90');
+        self::expectExceptionMessageIsOrContains('Latitude must be between -90 and 90');
 
         (new Parser('100N'))->parseAsCoordinates();
     }
@@ -124,7 +124,7 @@ class ParserInvalidInputTest extends TestCase
     public function testRejectsPointWithTwoLatitudeCardinals(): void
     {
         self::expectException(UnexpectedValueException::class);
-        self::expectExceptionMessage('Expected LongitudeOne\\GeoParser\\Lexer::T_CARDINAL_LON');
+        self::expectExceptionMessageIsOrContains('Expected LongitudeOne\\GeoParser\\Lexer::T_CARDINAL_LON');
 
         (new Parser('40°N 45°S'))->parse();
     }

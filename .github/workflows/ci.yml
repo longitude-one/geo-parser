@@ -45,13 +45,12 @@ jobs:
 
             core.setOutput('markdown', String(markdown));
 
-            const stable = [{"php": "8.3", "coverage": true, "lexer": "^3.0"}, {"php": "8.4", "coverage":
-            false, "lexer": "^3.0"}, {"php": "8.5", "coverage": false, "lexer": "^3.0"}];
+            const versions = ['8.4', '8.5', '8.6'];
 
-            const experimental = [{"php": "8.3", "lexer": "3.1.x-dev", "coverage": false}, {"php": "8.4",
-            "lexer": "3.1.x-dev", "coverage": false}, {"php": "8.4", "lexer": "4.0.x-dev", "coverage": false},
-            {"php": "8.5", "lexer": "3.1.x-dev", "coverage": false}, {"php": "8.5", "lexer": "4.0.x-dev",
-            "coverage": false}];
+            const stable = versions.map(php => ({php, lexer: '^3.0', coverage: php === '8.4'}));
+
+            const experimental = versions.flatMap(php =>
+              ['3.1.x-dev', '4.0.x-dev'].map(lexer => ({php, lexer, coverage: false})));
 
             core.setOutput('matrix', JSON.stringify({include: scheduled ? [...stable, ...experimental] :
             stable}));

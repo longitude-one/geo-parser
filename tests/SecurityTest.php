@@ -198,7 +198,7 @@ class SecurityTest extends TestCase
     public function testParseWithoutInputAsCoordinateThrowsInvalidArgumentException(): void
     {
         $this->expectException(InvalidArgumentException::class);
-        $this->expectExceptionMessage('An input value must be provided to either the constructor or the parseAsCoordinates method.');
+        $this->expectExceptionMessageIsOrContains('An input value must be provided to either the constructor or the parseAsCoordinates method.');
 
         (new Parser())->parseAsCoordinates();
     }
@@ -210,7 +210,7 @@ class SecurityTest extends TestCase
     public function testParseWithoutInputThrowsInvalidArgumentException(): void
     {
         $this->expectException(InvalidArgumentException::class);
-        $this->expectExceptionMessage('An input value must be provided to either the constructor or the parse method.');
+        $this->expectExceptionMessageIsOrContains('An input value must be provided to either the constructor or the parse method.');
 
         (new Parser())->parse();
     }
