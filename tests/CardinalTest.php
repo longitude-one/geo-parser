@@ -14,7 +14,7 @@ declare(strict_types=1);
 
 namespace LongitudeOne\GeoParser\Tests;
 
-use LongitudeOne\Core\Enum\AxisEnum;
+use LongitudeOne\SpatialCore\Enum\AxisEnum;
 use LongitudeOne\GeoParser\Exception\LogicException;
 use LongitudeOne\GeoParser\Internal\Cardinal;
 use PHPUnit\Framework\Attributes\DataProvider;

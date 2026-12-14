@@ -14,8 +14,8 @@ declare(strict_types=1);
 
 namespace LongitudeOne\GeoParser\Internal;
 
-use LongitudeOne\Core\Diagnostic\DiagnosticValueFormatter;
-use LongitudeOne\Core\Enum\AxisEnum;
+use LongitudeOne\SpatialCore\Diagnostic\DiagnosticValueFormatter;
+use LongitudeOne\SpatialCore\Enum\AxisEnum;
 use LongitudeOne\GeoParser\Coordinate;
 use LongitudeOne\GeoParser\Exception\LogicException;
 use LongitudeOne\GeoParser\Exception\RangeException;

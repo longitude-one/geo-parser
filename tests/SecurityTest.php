@@ -14,7 +14,7 @@ declare(strict_types=1);
 
 namespace LongitudeOne\GeoParser\Tests;
 
-use LongitudeOne\Core\Diagnostic\DiagnosticValueFormatter;
+use LongitudeOne\SpatialCore\Diagnostic\DiagnosticValueFormatter;
 use LongitudeOne\GeoParser\Exception\ExceptionInterface;
 use LongitudeOne\GeoParser\Exception\InvalidArgumentException;
 use LongitudeOne\GeoParser\Exception\RangeException;

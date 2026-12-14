@@ -14,7 +14,7 @@ declare(strict_types=1);
 
 namespace LongitudeOne\GeoParser;
 
-use LongitudeOne\Core\Enum\AxisEnum;
+use LongitudeOne\SpatialCore\Enum\AxisEnum;
 
 /**
  * A coordinate value with its optional geographic axis.
