@@ -72,7 +72,7 @@ class CardinalTest extends TestCase
     public function testUnknownCardinalTokenThrowsLibraryLogicException(): void
     {
         self::expectException(LogicException::class);
-        self::expectExceptionMessage('Token "X" is not a cardinal direction.');
+        self::expectExceptionMessageIsOrContains('Token "X" is not a cardinal direction.');
 
         Cardinal::fromToken('X');
     }

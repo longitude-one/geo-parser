@@ -89,7 +89,7 @@ class TokenStreamTest extends TestCase
         $stream = new TokenStream('40', $lexer);
 
         self::expectException(LogicException::class);
-        self::expectExceptionMessage('Cannot consume token type '.Lexer::T_FLOAT.'.');
+        self::expectExceptionMessageIsOrContains('Cannot consume token type '.Lexer::T_FLOAT.'.');
 
         $stream->consume(Lexer::T_FLOAT);
     }

@@ -2,8 +2,8 @@
 
 ## Project Structure & Module Organization
 
-This library parses geographic coordinate strings and requires PHP 8.3 or later;
-CI tests PHP 8.3, 8.4, and 8.5. Code uses PSR-4: `LongitudeOne\GeoParser\` maps
+This library parses geographic coordinate strings and requires PHP 8.4 or later;
+CI tests PHP 8.4, 8.5, and 8.6. Code uses PSR-4: `LongitudeOne\GeoParser\` maps
 to `lib/` . Public classes include `Lexer` , `Parser` , `Coordinate` , and
 `Point` . The axis enum is `LongitudeOne\Core\Enum\AxisEnum` , provided by
 `longitude-one/spatial-core` . Keep parser implementation details in
@@ -71,7 +71,7 @@ a working branch and open a pull request. Stay on the current working branch
 unless the task requires switching branches.
 
 The CI runs on pull requests, weekly and manually. Stable Doctrine Lexer is
-tested on PHP 8.3–8.5; development branches are tested weekly. Markdown checks
+tested on PHP 8.4–8.6; development branches are tested weekly. Markdown checks
 are separate. A lightweight push workflow updates Codecov on main. See
 CONTRIBUTING.md for the CI policy.
 
