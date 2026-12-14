@@ -127,10 +127,13 @@ are part of the continuous integration matrix.
 
 ### Support Policy
 
-The non-breaking-change guarantee applies only to the `Lexer` and `Parser`
-classes. `AxisEnum` is provided by the `longitude-one/spatial-core` dependency.
-All other classes are internal implementation details and may change or be
-removed in any release.
+Minor and patch releases preserve backward compatibility for the public APIs
+of `Lexer`, `Parser`, `Coordinate`, and `Point`. For `Coordinate` and
+`Point`, this includes their public constructors, accessors, and the types
+they accept and return. The `longitude-one/spatial-core` dependency provides `AxisEnum`.
+
+Classes in the `LongitudeOne\GeoParser\Internal` namespace are
+implementation details and may change in any release.
 
 Only the latest major version receives feature and bug fixes. Non-security
 issues will not be addressed during the security-fixes period.
