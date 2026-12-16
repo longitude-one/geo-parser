@@ -125,6 +125,30 @@ jobs:
           files: build/coverage/clover.xml
           disable_search: true
           fail_ci_if_error: true
+  minimum-dependencies:
+    name: PHP 8.4 / Minimum dependencies
+    needs: changes
+    if: needs.changes.outputs.code == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      COMPOSER_NO_INTERACTION: '1'
+    steps:
+      - uses: actions/checkout@v7
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+          coverage: none
+          tools: composer:v2
+          extensions: dom, mbstring
+      - name: Install minimum Doctrine Lexer and Spatial Core versions
+        run: >-
+          composer update --prefer-dist
+          --with=doctrine/lexer:3.0.0
+          --with=longitude-one/spatial-core:2.0.1
+      - name: Run tests without coverage
+        run: composer test
   markdown:
     name: Markdown
     needs: changes
@@ -152,6 +176,7 @@ jobs:
     needs:
       - changes
       - tests
+      - minimum-dependencies
       - markdown
     runs-on: ubuntu-24.04
     timeout-minutes: 2

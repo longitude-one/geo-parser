@@ -17,7 +17,7 @@
     "require": {
         "php": "^8.4",
         "doctrine/lexer": "^3.0",
-        "longitude-one/spatial-core": "^1.1"
+        "longitude-one/spatial-core": "^2.0.1"
     },
     "require-dev": {
         "ext-dom": "*",

@@ -14,8 +14,8 @@ declare(strict_types=1);
 
 namespace LongitudeOne\GeoParser\Tests;
 
-use LongitudeOne\Core\Enum\AxisEnum;
 use LongitudeOne\GeoParser\Coordinate;
+use LongitudeOne\SpatialCore\Enum\AxisEnum;
 use PHPUnit\Framework\TestCase;
 
 /**

@@ -62,7 +62,7 @@ class ParserInvalidInputTest extends TestCase
         self::expectException($exception);
         self::expectExceptionMessageIsOrContains($message);
 
-        (new Parser($input))->parseAsCoordinates();
+        new Parser($input)->parseAsCoordinates();
     }
 
     /**
@@ -81,7 +81,7 @@ class ParserInvalidInputTest extends TestCase
         self::expectException($exception);
         self::expectExceptionMessageIsOrContains($message);
 
-        (new Parser($input))->parse();
+        new Parser($input)->parse();
     }
 
     /**
@@ -93,7 +93,7 @@ class ParserInvalidInputTest extends TestCase
         self::expectException(RangeException::class);
         self::expectExceptionMessageIsOrContains('Latitude must be between -90 and 90');
 
-        (new Parser('100N'))->parseAsCoordinates();
+        new Parser('100N')->parseAsCoordinates();
     }
 
     /**
@@ -107,7 +107,7 @@ class ParserInvalidInputTest extends TestCase
     {
         foreach (['parse', 'parseAsCoordinates'] as $method) {
             try {
-                (new Parser($input))->{$method}();
+                new Parser($input)->{$method}();
                 self::fail('Expected a syntax error for malformed coordinates.');
             } catch (UnexpectedValueException $exception) {
                 self::assertStringStartsWith('[Syntax Error]', $exception->getMessage());
@@ -126,6 +126,6 @@ class ParserInvalidInputTest extends TestCase
         self::expectException(UnexpectedValueException::class);
         self::expectExceptionMessageIsOrContains('Expected LongitudeOne\\GeoParser\\Lexer::T_CARDINAL_LON');
 
-        (new Parser('40°N 45°S'))->parse();
+        new Parser('40°N 45°S')->parse();
     }
 }

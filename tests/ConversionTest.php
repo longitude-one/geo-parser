@@ -57,7 +57,7 @@ class ConversionTest extends TestCase
     #[DataProvider('dataSource')]
     public function testConversionPreservesConstructorType(string|int|float $input, int|float $expected): void
     {
-        $value = (new Parser($input))->parse();
+        $value = new Parser($input)->parse();
 
         self::assertSame($expected, $value);
     }
@@ -72,7 +72,7 @@ class ConversionTest extends TestCase
     #[DataProvider('dataSource')]
     public function testConversionPreservesParameterType(string|int|float $input, int|float $expected): void
     {
-        $value = (new Parser())->parse($input);
+        $value = new Parser()->parse($input);
 
         self::assertSame($expected, $value);
     }

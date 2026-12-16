@@ -50,6 +50,6 @@ class AngleTest extends TestCase
     #[DataProvider('dataSourceAngles')]
     public function testConvertsToDecimalDegrees(int|float $degrees, ?float $minutes, ?float $seconds, int|float $expected): void
     {
-        self::assertSame($expected, (new Angle($degrees, $minutes, $seconds))->toDecimalDegrees());
+        self::assertSame($expected, new Angle($degrees, $minutes, $seconds)->toDecimalDegrees());
     }
 }

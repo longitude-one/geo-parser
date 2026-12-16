@@ -51,7 +51,7 @@ class ParserFormatsTest extends TestCase
     #[DataProvider('dataSourceSupportedValues')]
     public function testAcceptedSyntaxReturnsExpectedNumericValue(string|int $input, int|float|array $expected): void
     {
-        self::assertEquals($expected, (new Parser())->parse($input));
+        self::assertEquals($expected, new Parser()->parse($input));
     }
 
     /**
@@ -65,7 +65,7 @@ class ParserFormatsTest extends TestCase
     public function testDocumentationPairsAcceptEverySeparator(array $coordinates, array $expected): void
     {
         foreach ([' ', ',', ' ,', ', ', ' , '] as $separator) {
-            self::assertEquals($expected, (new Parser(implode($separator, $coordinates)))->parse());
+            self::assertEquals($expected, new Parser(implode($separator, $coordinates))->parse());
         }
     }
 
@@ -77,7 +77,7 @@ class ParserFormatsTest extends TestCase
     {
         self::assertEquals(
             [-79.94861111111111, 40.44611111111111],
-            (new Parser('79°56′55″W, 40°26′46″N'))->parse(),
+            new Parser('79°56′55″W, 40°26′46″N')->parse(),
         );
     }
 

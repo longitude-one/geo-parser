@@ -30,7 +30,7 @@ if (!$document->load($coverageFile)) {
     exit(2);
 }
 
-$metrics = (new DOMXPath($document))->query('/coverage/project/metrics')->item(0);
+$metrics = new DOMXPath($document)->query('/coverage/project/metrics')->item(0);
 
 if (!$metrics instanceof DOMElement) {
     fwrite(\STDERR, "Coverage report does not contain project metrics.\n");

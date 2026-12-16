@@ -97,7 +97,7 @@ class ParserCharacterizationTest extends TestCase
     #[DataProvider('dataSourceCoordinateFormats')]
     public function testConstructorInputMatchesCurrentBehavior(string $input, int|float|array $expected): void
     {
-        self::assertSame($expected, (new Parser($input))->parse());
+        self::assertSame($expected, new Parser($input)->parse());
     }
 
     /**
@@ -115,7 +115,7 @@ class ParserCharacterizationTest extends TestCase
         self::expectException($exception);
         self::expectExceptionMessageIsOrContains($message);
 
-        (new Parser($input))->parse();
+        new Parser($input)->parse();
     }
 
     /**
