@@ -107,6 +107,10 @@ passes an axis to `Coordinate` or reads it via `Coordinate::getAxis()`.
 
 ## Roadmap
 
+Support for Geo Parser, including security fixes, ends on 31 December 2027.
+Spatial Types will replace `geo-parser` with `spatial-coordinate-parser`
+in its next major release, `spatial-types` v2.
+
 > [!NOTE]
 > A major release may increase the minimum supported PHP version. Other
 > breaking changes are documented in the changelog.
@@ -117,8 +121,7 @@ passes an axis to `Coordinate` or reads it via `Coordinate::getAxis()`.
 |---------|-----------------------------|-----------------|----------------|---------------------------|--------------|------------------|------------------|
 | 3       | 8.1 - 8.2 - 8.3 - 8.4 - 8.5 | From 8.1 to 8.5 | ^2.1 - ^3.0    | 2.1 3.0 3.1-xdev 4.0-xdev | 04 May 2024  | 31 August 2026   | 31 December 2026 |
 | 4       | 8.3 - 8.4 - 8.5             | 8.3 - 8.4 - 8.5 | ^3.0.1         | 3.0 3.1-xdev 4.0-xdev     | August 2026  | 31 December 2026 | 31 December 2027 |
-| 5       | 8.4 - 8.5 - 8.6             | 8.4 - 8.5 - 8.6 | ^3.0           | 3.0 3.1-xdev 4.0-xdev     | January 2027 | 31 December 2027 | 31 December 2028 |
-| 6       | 8.5                         | 8.5             |                | 3.0 3.1-xdev 4.0-xdev.    | January 2028 | 31 December 2028 | 31 December 2029 |
+| 5       | 8.4 - 8.5 - 8.6             | 8.4 - 8.5 - 8.6 | ^3.0.2         | 3.0 3.1-xdev 4.0-xdev     | January 2027 | 31 December 2027 | 31 December 2027 |
 
 <!-- markdownlint-enable MD013 -->
 
