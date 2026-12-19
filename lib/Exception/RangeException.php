@@ -14,7 +14,7 @@ declare(strict_types=1);
 
 namespace LongitudeOne\GeoParser\Exception;
 
-use LongitudeOne\Core\Diagnostic\DiagnosticValueFormatter;
+use LongitudeOne\SpatialCore\Diagnostic\DiagnosticValueFormatter;
 
 /**
  * RangeException.

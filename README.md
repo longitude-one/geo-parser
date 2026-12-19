@@ -55,10 +55,10 @@ and a `Point` for a pair. An axis is set only when the input contains a cardinal
 direction; otherwise `getAxis()` returns `null` .
 
 ```php
-use LongitudeOne\Core\Enum\AxisEnum;
 use LongitudeOne\GeoParser\Coordinate;
 use LongitudeOne\GeoParser\Parser;
 use LongitudeOne\GeoParser\Point;
+use LongitudeOne\SpatialCore\Enum\AxisEnum;
 
 $coordinate = (new Parser('40°26\'46"N'))->parseAsCoordinates();
 
@@ -97,7 +97,20 @@ Signs and cardinal directions must agree: `-75W` is accepted; `+75W` is rejected
 Library parsing exceptions implement `LongitudeOne\GeoParser\Exception\ExceptionInterface`.
 Native integers and floats are returned unchanged, without geographic range validation.
 
+## Upgrading from 4.x to 5.x
+
+GeoParser 5 requires PHP 8.4 or later and Spatial Core 2.0.1 or later
+within the 2.x series. Update imports and type declarations that refer
+to `LongitudeOne\Core\Enum\AxisEnum` to use
+`LongitudeOne\SpatialCore\Enum\AxisEnum`. This includes code that
+passes an axis to `Coordinate` or reads it via `Coordinate::getAxis()`.
+
 ## Roadmap
+
+Active support for Geo Parser ends on 31 December 2027.
+Geo Parser 5 will receive security fixes through 31 December 2028.
+Spatial Types will replace `geo-parser` with `spatial-coordinate-parser`
+in its next major release, `spatial-types` v2.
 
 > [!NOTE]
 > A major release may increase the minimum supported PHP version. Other
@@ -109,8 +122,7 @@ Native integers and floats are returned unchanged, without geographic range vali
 |---------|-----------------------------|-----------------|----------------|---------------------------|--------------|------------------|------------------|
 | 3       | 8.1 - 8.2 - 8.3 - 8.4 - 8.5 | From 8.1 to 8.5 | ^2.1 - ^3.0    | 2.1 3.0 3.1-xdev 4.0-xdev | 04 May 2024  | 31 August 2026   | 31 December 2026 |
 | 4       | 8.3 - 8.4 - 8.5             | 8.3 - 8.4 - 8.5 | ^3.0.1         | 3.0 3.1-xdev 4.0-xdev     | August 2026  | 31 December 2026 | 31 December 2027 |
-| 5       | 8.4 - 8.5                   | 8.4 - 8.5       |                | 3.0 3.1-xdev 4.0-xdev     | January 2027 | 31 December 2027 | 31 December 2028 |
-| 6       | 8.5                         | 8.5             |                | 3.0 3.1-xdev 4.0-xdev.    | January 2028 | 31 December 2028 | 31 December 2029 |
+| 5       | 8.4 - 8.5 - 8.6             | 8.4 - 8.5 - 8.6 | ^3.0.2         | 3.0 3.1-xdev 4.0-xdev     | January 2027 | 31 December 2027 | 31 December 2028 |
 
 <!-- markdownlint-enable MD013 -->
 
@@ -119,10 +131,13 @@ are part of the continuous integration matrix.
 
 ### Support Policy
 
-The non-breaking-change guarantee applies only to the `Lexer` and `Parser`
-classes. `AxisEnum` is provided by the `longitude-one/spatial-core` dependency.
-All other classes are internal implementation details and may change or be
-removed in any release.
+Minor and patch releases preserve backward compatibility for the public APIs
+of `Lexer`, `Parser`, `Coordinate`, and `Point`. For `Coordinate` and
+`Point`, this includes their public constructors, accessors, and the types
+they accept and return. The `longitude-one/spatial-core` dependency provides `AxisEnum`.
+
+Classes in the `LongitudeOne\GeoParser\Internal` namespace are
+implementation details and may change in any release.
 
 Only the latest major version receives feature and bug fixes. Non-security
 issues will not be addressed during the security-fixes period.

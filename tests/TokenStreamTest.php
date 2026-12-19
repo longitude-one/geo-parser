@@ -14,10 +14,10 @@ declare(strict_types=1);
 
 namespace LongitudeOne\GeoParser\Tests;
 
-use LongitudeOne\Core\Enum\AxisEnum;
 use LongitudeOne\GeoParser\Exception\LogicException;
 use LongitudeOne\GeoParser\Internal\TokenStream;
 use LongitudeOne\GeoParser\Lexer;
+use LongitudeOne\SpatialCore\Enum\AxisEnum;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
@@ -89,7 +89,7 @@ class TokenStreamTest extends TestCase
         $stream = new TokenStream('40', $lexer);
 
         self::expectException(LogicException::class);
-        self::expectExceptionMessage('Cannot consume token type '.Lexer::T_FLOAT.'.');
+        self::expectExceptionMessageIsOrContains('Cannot consume token type '.Lexer::T_FLOAT.'.');
 
         $stream->consume(Lexer::T_FLOAT);
     }

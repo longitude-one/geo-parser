@@ -14,12 +14,12 @@ declare(strict_types=1);
 
 namespace LongitudeOne\GeoParser\Tests;
 
-use LongitudeOne\Core\Enum\AxisEnum;
 use LongitudeOne\GeoParser\Coordinate;
 use LongitudeOne\GeoParser\Exception\RangeException;
 use LongitudeOne\GeoParser\Exception\UnexpectedValueException;
 use LongitudeOne\GeoParser\Parser;
 use LongitudeOne\GeoParser\Point;
+use LongitudeOne\SpatialCore\Enum\AxisEnum;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
@@ -97,7 +97,7 @@ final class Issue31Test extends TestCase
     {
         self::expectException($exception);
 
-        (new Parser($input))->parse();
+        new Parser($input)->parse();
     }
 
     /**
@@ -111,6 +111,6 @@ final class Issue31Test extends TestCase
     {
         self::expectException($exception);
 
-        (new Parser($input))->parseAsCoordinates();
+        new Parser($input)->parseAsCoordinates();
     }
 }

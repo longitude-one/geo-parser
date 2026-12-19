@@ -14,11 +14,11 @@ declare(strict_types=1);
 
 namespace LongitudeOne\GeoParser\Tests;
 
-use LongitudeOne\Core\Diagnostic\DiagnosticValueFormatter;
 use LongitudeOne\GeoParser\Exception\ExceptionInterface;
 use LongitudeOne\GeoParser\Exception\RangeException;
 use LongitudeOne\GeoParser\Internal\Cardinal;
 use LongitudeOne\GeoParser\Parser;
+use LongitudeOne\SpatialCore\Diagnostic\DiagnosticValueFormatter;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
@@ -66,7 +66,7 @@ final class DiagnosticExceptionsTest extends TestCase
             $input = $prefix.$value;
             foreach (['parse', 'parseAsCoordinates'] as $method) {
                 try {
-                    (new Parser($input))->{$method}();
+                    new Parser($input)->{$method}();
                     self::fail('Expected a library exception.');
                 } catch (ExceptionInterface $exception) {
                     self::assertStringContainsString(DiagnosticValueFormatter::format($input), $exception->getMessage());
