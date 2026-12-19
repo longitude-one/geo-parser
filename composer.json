@@ -16,7 +16,7 @@
     "license": "MIT",
     "require": {
         "php": "^8.4",
-        "doctrine/lexer": "^3.0",
+        "doctrine/lexer": "^3.0.2",
         "longitude-one/spatial-core": "^2.0.1"
     },
     "require-dev": {

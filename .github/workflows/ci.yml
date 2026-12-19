@@ -47,7 +47,7 @@ jobs:
 
             const versions = ['8.4', '8.5', '8.6'];
 
-            const stable = versions.map(php => ({php, lexer: '^3.0', coverage: php === '8.4'}));
+            const stable = versions.map(php => ({php, lexer: '^3.0.2', coverage: php === '8.4'}));
 
             const experimental = versions.flatMap(php =>
               ['3.1.x-dev', '4.0.x-dev'].map(lexer => ({php, lexer, coverage: false})));
@@ -145,7 +145,7 @@ jobs:
       - name: Install minimum Doctrine Lexer and Spatial Core versions
         run: >-
           composer update --prefer-dist
-          --with=doctrine/lexer:3.0.0
+          --with=doctrine/lexer:3.0.2
           --with=longitude-one/spatial-core:2.0.1
       - name: Run tests without coverage
         run: composer test
