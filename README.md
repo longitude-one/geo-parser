@@ -6,7 +6,7 @@
 [![CI](https://github.com/longitude-one/geo-parser/actions/workflows/ci.yml/badge.svg)](https://github.com/longitude-one/geo-parser/actions/workflows/ci.yml)
 [![Coverage](https://codecov.io/gh/longitude-one/geo-parser/branch/main/graph/badge.svg)](https://codecov.io/gh/longitude-one/geo-parser/tree/main)
 [![Monthly downloads](https://img.shields.io/packagist/dm/longitude-one/geo-parser)](https://packagist.org/packages/longitude-one/geo-parser)
-[![Documentation](https://img.shields.io/badge/docs-v4-blue)](https://www.longitude-one.fr/geo-parser/v4/index.html)
+[![Documentation](https://img.shields.io/badge/docs-v5-blue)](https://www.longitude-one.fr/geo-parser/v5/index.html)
 
 Parse geographic coordinate strings into decimal values or typed coordinates.
 Use scalar results for simple conversions, or retain explicit cardinal axes with typed results.
@@ -14,7 +14,7 @@ Use scalar results for simple conversions, or retain explicit cardinal axes with
 ## Installation
 
 ```bash
-composer require longitude-one/geo-parser:^4.1.1
+composer require longitude-one/geo-parser:^5.0.0
 ```
 
 ## Usage
@@ -79,7 +79,7 @@ whose two coordinates both have a `null` axis.
 
 ## Documentation
 
-Read the [official documentation](https://www.longitude-one.fr/geo-parser/v4/index.html).
+Read the [official documentation](https://www.longitude-one.fr/geo-parser/v5/index.html).
 
 See the [coordinate format guide](docs/coordinate-formats.md) for accepted syntax, return values and exceptions.
 

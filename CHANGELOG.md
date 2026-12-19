@@ -2,6 +2,75 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## 5.0.0 (2026-12-19)
+
+### ⚠ ⚠ BREAKING CHANGES — 5.0.0
+
+* **dependencies:** migrate to spatial-core 2.x namespaces
+* **dependencies:** migrate to spatial-core 2.x namespaces
+* **dependencies:** require PHP 8.4 and upgrade to PHPUnit 13
+* **dependencies:** require PHP 8.4 and upgrade to PHPUnit 13
+
+### 🐛 Bug Fixes — 5.0.0
+
+* **ci:** Pin phpmd to version 2.15 for CI stability ([ffc943c](https://github.com/longitude-one/geo-parser/commit/ffc943c05240d99a45e2119b4d2fa6700784db4b))
+* update README installation example to use caret versioning and add version suffix in version context ([649e902](https://github.com/longitude-one/geo-parser/commit/649e90207873f8efb64094d6c2dfa1d56b844cda))
+
+### 🛡️ Security Fixes — 5.0.0
+
+* **PDepend:** force PDepend 3.1 to fix CWE-59 ([97e24b6](https://github.com/longitude-one/geo-parser/commit/97e24b6bdbd983131ca2c15b57a84563271754e9))
+
+### ♻️ Refactoring — 5.0.0
+
+* add methods in CoordinateParser and Lexer classes ([1331381](https://github.com/longitude-one/geo-parser/commit/1331381dcd40cad9f98ce907c37f63b050604cab))
+* enhance README version updater to update documentation version and installation example ([3d56d7a](https://github.com/longitude-one/geo-parser/commit/3d56d7a72cee048fac167786f942ba0a0fe867d2))
+* improve README version updater to handle installation example correctly ([da1fe10](https://github.com/longitude-one/geo-parser/commit/da1fe1052698da71065e5bd67fea420353389f37))
+* reorganize quality tools and update configuration files ([3f6ea83](https://github.com/longitude-one/geo-parser/commit/3f6ea83f1fdd3c1209448d5255fe20dc936dbc87))
+* update CI configuration, improve coverage reporting, and enhance quality tool commands ([d5669eb](https://github.com/longitude-one/geo-parser/commit/d5669eb3a88ececd29fe83a6653c390e8cf63586))
+
+### 📚 Documentation — 5.0.0
+
+* announce Geo Parser end of support ([401d67a](https://github.com/longitude-one/geo-parser/commit/401d67acd6de80725e7f3e15bdcc62ba9b0d87e9))
+* clarify backward compatibility guarantees ([f152820](https://github.com/longitude-one/geo-parser/commit/f152820775bf1528753d4e94c5230ae129238233))
+* clarify Geo Parser 5 security support ([f1cf8f7](https://github.com/longitude-one/geo-parser/commit/f1cf8f7d0570ffeb0bc1e3bfe8bbcea831fa7066))
+* **commits:** document security and breaking change conventions ([ab77744](https://github.com/longitude-one/geo-parser/commit/ab77744c69021e63905818be0c53368ad21afac2))
+* enhance PHPDoc comments across multiple files for improved clarity ([7f069f6](https://github.com/longitude-one/geo-parser/commit/7f069f6a485216997b963dac0bd657d2995b591d))
+* update CONTRIBUTING.md and add README files for quality tools and tests ([6725911](https://github.com/longitude-one/geo-parser/commit/6725911fec639c576d7a7e9551fba8decb87f65d))
+
+### 👷 CI/CD — 5.0.0
+
+* add ext-dom dependency for CI workflows and composer ([fc2b594](https://github.com/longitude-one/geo-parser/commit/fc2b594755c3c01eabb9acd678b4ecc479032301))
+* add scheduled cron job for weekly CI runs ([a6b745b](https://github.com/longitude-one/geo-parser/commit/a6b745b2c4d582f3e2c76cadd344a3c9a90d0780))
+* align quality checks with PHPMD 3 migration ([c70c999](https://github.com/longitude-one/geo-parser/commit/c70c999c2fe6c8f34bfa744b66dffb6400e64275))
+* **dependencies:** test minimum supported versions ([fdb51ad](https://github.com/longitude-one/geo-parser/commit/fdb51ad5ecd8a3f1b95dd7bbf67780a394fa18dd))
+* run checks only for pull requests ([bee9903](https://github.com/longitude-one/geo-parser/commit/bee990330c91414d6563ab4a669489f04d5a3076))
+* update CI configuration, add phpunit.ci.xml for coverage, and enhance documentation ([c83facc](https://github.com/longitude-one/geo-parser/commit/c83facc579a803f2788d71bd528dce3f1acaf286))
+
+### 🔧 Maintenance — 5.0.0
+
+* **dependencies:** migrate to spatial-core 2.x namespaces ([5170b6a](https://github.com/longitude-one/geo-parser/commit/5170b6a20515802b46473d9499bf0123ebe74b6c))
+* **dependencies:** migrate to spatial-core 2.x namespaces ([fd3f8fb](https://github.com/longitude-one/geo-parser/commit/fd3f8fb24e892e45def23e2b3e34c29e9ac07c38))
+* **dependencies:** require PHP 8.4 and upgrade to PHPUnit 13 ([c9ebad7](https://github.com/longitude-one/geo-parser/commit/c9ebad724ecf6e4841e99920250d08b28806d1c9))
+* **dependencies:** require PHP 8.4 and upgrade to PHPUnit 13 ([ffb623a](https://github.com/longitude-one/geo-parser/commit/ffb623ae666a0e9f57d4bf5678d6ab7c6cdde232))
+* **php:** adopt PHP 8.4 constructor syntax ([b39a2a5](https://github.com/longitude-one/geo-parser/commit/b39a2a5a3e33f112527a177ea16a8a93e50724ae))
+* **quality:** add security release section ([561fbff](https://github.com/longitude-one/geo-parser/commit/561fbffcf6987256ec839b5b0441fcd4d34ba109))
+* **release:** v4.1.1 🎉 ([c8e6ea9](https://github.com/longitude-one/geo-parser/commit/c8e6ea92d9a3a3d4c61f740caddb413682d54138))
+* update changelog and documentation for version 4.1.0 ([cb50e18](https://github.com/longitude-one/geo-parser/commit/cb50e183feb05cfd3006ad77c852d4daaada5f05))
+* update file headers to reflect project name and copyright information ([af9d9b9](https://github.com/longitude-one/geo-parser/commit/af9d9b997bb9addada2969ceeb771ffab0ab3151))
+* update markdownlint configuration to include line length rule ([5a7c421](https://github.com/longitude-one/geo-parser/commit/5a7c4219896dfb993af6083332c01f065fd8fa2a))
+* Upgrade lexer minimal version from 3.0.0 to 3.0.2 ([69d9c2e](https://github.com/longitude-one/geo-parser/commit/69d9c2e3afff3254b26912034d7be765d697af7a))
+
+### 📊​ Quality tools — 5.0.0
+
+* **PHP_CS:** integrate PHP_CodeSniffer for code quality checks and add configuration files ([3ddf05b](https://github.com/longitude-one/geo-parser/commit/3ddf05bbecb76881a93948ad2d6500305c160070))
+* **PHP-CS-FIXER:** update PHP-CS-Fixer configuration ([e8976a7](https://github.com/longitude-one/geo-parser/commit/e8976a7419e16fdaf4c20ca84e4f76ba59573cd5))
+* **PHP-Stan:** Update phpstan dependencies and clean up configuration files ([2328fe0](https://github.com/longitude-one/geo-parser/commit/2328fe07fd967d515a36b610b42cb55923bf5d1d))
+* **PHPMD:** remove legacy codeclimate-ruleset configuration ([9cbf407](https://github.com/longitude-one/geo-parser/commit/9cbf407fd3cc1adec76873d6e264cbbfeb02fce7))
+* **PHPMD:** update rulesets in PHPMD configuration for improved code quality checks ([0d9756d](https://github.com/longitude-one/geo-parser/commit/0d9756ded34d54db8602f090e70e53b3c3466553))
+* update .gitattributes to refine export-ignore rules and improve file handling ([365f95f](https://github.com/longitude-one/geo-parser/commit/365f95f8ea8a8849eff91a43b47833a0eb335054))
+* update historical examples in dataSourceBad for clarity and maintainability ([afe7e41](https://github.com/longitude-one/geo-parser/commit/afe7e414d122f51ca47f4d588fe1cc711a898e4a))
+* upgrade PHPMD configuration and rulesets ([37c99c8](https://github.com/longitude-one/geo-parser/commit/37c99c88e5a47fcad0cf85254b82bab255c186b4))
+
 ## 4.1.1 (2026-12-16)
 
 ### 🐛 Bug Fixes — 4.1.1
