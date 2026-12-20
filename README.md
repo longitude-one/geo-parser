@@ -14,7 +14,7 @@ Use scalar results for simple conversions, or retain explicit cardinal axes with
 ## Installation
 
 ```bash
-composer require longitude-one/geo-parser:^4.1.1
+composer require longitude-one/geo-parser:^4.1.2
 ```
 
 ## Usage
