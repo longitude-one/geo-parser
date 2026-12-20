@@ -71,6 +71,10 @@ All notable changes to this project will be documented in this file. See [commit
 * update historical examples in dataSourceBad for clarity and maintainability ([afe7e41](https://github.com/longitude-one/geo-parser/commit/afe7e414d122f51ca47f4d588fe1cc711a898e4a))
 * upgrade PHPMD configuration and rulesets ([37c99c8](https://github.com/longitude-one/geo-parser/commit/37c99c88e5a47fcad0cf85254b82bab255c186b4))
 
+## 4.1.2 (2026-12-20)
+
+Packagist conflict fixed.
+
 ## 4.1.1 (2026-12-16)
 
 ### 🐛 Bug Fixes — 4.1.1
