@@ -107,9 +107,10 @@ passes an axis to `Coordinate` or reads it via `Coordinate::getAxis()`.
 
 ## Roadmap
 
-Active support for Geo Parser ends on 31 December 2027.
+Use Geo Parser 5.x for new applications. Active support for 5.x ends on 31 December 2027.
 Geo Parser 5 will receive security fixes through 31 December 2028.
-Spatial Types will replace `geo-parser` with `spatial-coordinate-parser`
+4.x receives security fixes only through 31 December 2027. Support for 3.x ended on 31 December 2025.
+Spatial Types plans to replace `geo-parser` with `spatial-coordinate-parser`
 in its next major release, `spatial-types` v2.
 
 > [!NOTE]
@@ -118,11 +119,11 @@ in its next major release, `spatial-types` v2.
 
 <!-- markdownlint-disable MD013 -->
 
-| Version | PHP compatibility           | Tested on       | Doctrine Lexer | Tested with Lexer         | Released     | Active Support   | Security fix     |
-|---------|-----------------------------|-----------------|----------------|---------------------------|--------------|------------------|------------------|
-| 3       | 8.1 - 8.2 - 8.3 - 8.4 - 8.5 | From 8.1 to 8.5 | ^2.1 - ^3.0    | 2.1 3.0 3.1-xdev 4.0-xdev | 04 May 2024  | 31 August 2026   | 31 December 2026 |
-| 4       | 8.3 - 8.4 - 8.5             | 8.3 - 8.4 - 8.5 | ^3.0.1         | 3.0 3.1-xdev 4.0-xdev     | August 2026  | 31 December 2026 | 31 December 2027 |
-| 5       | 8.4 - 8.5 - 8.6             | 8.4 - 8.5 - 8.6 | ^3.0.2         | 3.0 3.1-xdev 4.0-xdev     | January 2027 | 31 December 2027 | 31 December 2028 |
+| Version   | PHP compatibility             | Tested on         | Doctrine Lexer   | Tested with Lexer           | Released       | Active Support     | Security fix       |
+| --------- | ----------------------------- | ----------------- | ---------------- | --------------------------- | -------------- | ------------------ | ------------------ |
+| 3         | 8.1 - 8.2 - 8.3 - 8.4 - 8.5   | From 8.1 to 8.5   | ^2.1 - ^3.0      | 2.1 3.0 3.1-xdev 4.0-xdev   | 27 April 2024  | 31 December 2024   | 31 December 2025   |
+| 4         | 8.3 - 8.4 - 8.5               | 8.3 - 8.4 - 8.5   | ^3.0.1           | 3.0 3.1-xdev 4.0-xdev       | August 2026    | 31 December 2026   | 31 December 2027   |
+| 5         | 8.4 - 8.5 - 8.6               | 8.4 - 8.5 - 8.6   | ^3.0.2           | 3.0 3.1-xdev 4.0-xdev       | December 2026  | 31 December 2027   | 31 December 2028   |
 
 <!-- markdownlint-enable MD013 -->
 
